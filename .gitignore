@@ -1,5 +1,7 @@
-bin/
 obj/
 *.user
 .vs/
+bin/Debug/
+bin/Release/net8.0/*.pdb
+bin/Release/net8.0/*.json
 
